@@ -1,0 +1,7 @@
+User-Agent: Baiduspider
+Allow: /
+
+User-Agent: *
+Allow: /
+
+Sitemap: https://saber3131.github.io/sitemap.xml
